@@ -1,0 +1,8 @@
+{
+  "name": "minimalist-daily-photo-ordering-game",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/generate-images.mjs"
+  }
+}
